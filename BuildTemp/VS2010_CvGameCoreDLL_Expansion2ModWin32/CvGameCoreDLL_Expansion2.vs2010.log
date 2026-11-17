@@ -1,0 +1,390 @@
+﻿cl : Command line warning D9040: ignoring option '/analyze'; Code Analysis warnings are not available in this edition of the compiler
+  _precompile.cpp
+cl : Command line warning D9040: ignoring option '/analyze'; Code Analysis warnings are not available in this edition of the compiler
+cl : Command line warning D9040: ignoring option '/analyze'; Code Analysis warnings are not available in this edition of the compiler
+cl : Command line warning D9040: ignoring option '/analyze'; Code Analysis warnings are not available in this edition of the compiler
+cl : Command line warning D9040: ignoring option '/analyze'; Code Analysis warnings are not available in this edition of the compiler
+  CustomMods.cpp
+cl : Command line warning D9040: ignoring option '/analyze'; Code Analysis warnings are not available in this edition of the compiler
+cl : Command line warning D9040: ignoring option '/analyze'; Code Analysis warnings are not available in this edition of the compiler
+  CvAchievementInfo.cpp
+  CvCityManager.cpp
+cl : Command line warning D9040: ignoring option '/analyze'; Code Analysis warnings are not available in this edition of the compiler
+cl : Command line warning D9040: ignoring option '/analyze'; Code Analysis warnings are not available in this edition of the compiler
+cl : Command line warning D9040: ignoring option '/analyze'; Code Analysis warnings are not available in this edition of the compiler
+cl : Command line warning D9040: ignoring option '/analyze'; Code Analysis warnings are not available in this edition of the compiler
+  CvEventLog.cpp
+cl : Command line warning D9040: ignoring option '/analyze'; Code Analysis warnings are not available in this edition of the compiler
+  CvGreatPersonInfo.cpp
+  CvPlotInfo.cpp
+  CvQuestInfo.cpp
+cl : Command line warning D9040: ignoring option '/analyze'; Code Analysis warnings are not available in this edition of the compiler
+  CvTargeting.cpp
+cl : Command line warning D9040: ignoring option '/analyze'; Code Analysis warnings are not available in this edition of the compiler
+  CvAchievementUnlocker.cpp
+  CvAdvisorCounsel.cpp
+  CvAdvisorRecommender.cpp
+  CvAIOperation.cpp
+  CvArea.cpp
+  CvArmyAI.cpp
+  CvAStar.cpp
+  CvBarbarians.cpp
+  CvBeliefClasses.cpp
+  CvBuilderTaskingAI.cpp
+  CvBuildingClasses.cpp
+  CvBuildingProductionAI.cpp
+  CvCity.cpp
+  CvCityAI.cpp
+  CvCityCitizens.cpp
+  CvCityConnections.cpp
+  CvCitySpecializationAI.cpp
+  CvCityStrategyAI.cpp
+  CvCultureClasses.cpp
+  CvDangerPlots.cpp
+  CvDatabaseUtility.cpp
+  CvDealAI.cpp
+  CvDealClasses.cpp
+  CvDiplomacyAI.cpp
+  CvDiplomacyRequests.cpp
+  CvEconomicAI.cpp
+  CvEmphasisClasses.cpp
+  CvEspionageClasses.cpp
+  CvFlavorManager.cpp
+  CvFractal.cpp
+  CvGame.cpp
+  CvGameCoreDLL.cpp
+  CvGameCoreEnumSerialization.cpp
+  CvGameCoreUtils.cpp
+  CvGameQueries.cpp
+  CvGameTextMgr.cpp
+  CvGlobals.cpp
+  CvGoodyHuts.cpp
+  CvGrandStrategyAI.cpp
+  CvHomelandAI.cpp
+  CvImprovementClasses.cpp
+  CvInfos.cpp
+  CvInfosSerializationHelper.cpp
+  CvInternalGameCoreUtils.cpp
+  CvMap.cpp
+  CvMapGenerator.cpp
+  CvMilitaryAI.cpp
+  CvMinorCivAI.cpp
+  CvNotificationClasses.cpp
+  CvNotifications.cpp
+  CvPlayer.cpp
+  CvPlayerAI.cpp
+  CvPlayerManager.cpp
+  CvPlot.cpp
+  CvPlotManager.cpp
+  CvPolicyAI.cpp
+  CvPolicyClasses.cpp
+  CvPopupInfoSerialization.cpp
+  CvPopupReturn.cpp
+  CvPreGame.cpp
+  CvProcessProductionAI.cpp
+  CvProjectClasses.cpp
+  CvProjectProductionAI.cpp
+  CvPromotionClasses.cpp
+  CvRandom.cpp
+  CvReligionClasses.cpp
+  CvReplayInfo.cpp
+  CvReplayMessage.cpp
+  CvSiteEvaluationClasses.cpp
+  CvStartPositioner.cpp
+  cvStopWatch.cpp
+  CvStructs.cpp
+  CvTacticalAI.cpp
+  CvTacticalAnalysisMap.cpp
+  CvTeam.cpp
+  CvTechAI.cpp
+  CvTechClasses.cpp
+  CvTradeClasses.cpp
+  CvTraitClasses.cpp
+  CvTreasury.cpp
+  CvTypes.cpp
+  CvUnit.cpp
+  CvUnitClasses.cpp
+  CvUnitCombat.cpp
+  CvUnitCycler.cpp
+  CvUnitMission.cpp
+  CvUnitMovement.cpp
+  CvUnitProductionAI.cpp
+  CvVotingClasses.cpp
+  CvWonderProductionAI.cpp
+  CvWorldBuilderMapLoader.cpp
+  CvDllBuildInfo.cpp
+  CvDllBuildingInfo.cpp
+  CvDllCity.cpp
+  CvDllCivilizationInfo.cpp
+  CvDllColorInfo.cpp
+  CvDllCombatInfo.cpp
+  CvDllContext.cpp
+  CvDllDatabaseUtility.cpp
+  CvDllDeal.cpp
+  CvDllDealAI.cpp
+  CvDllDiplomacyAI.cpp
+  CvDllDlcPackageInfo.cpp
+  CvDllEraInfo.cpp
+  CvDllFeatureInfo.cpp
+  CvDllGame.cpp
+  CvDllGameAsynch.cpp
+  CvDllGameDeals.cpp
+  CvDllGameOptionInfo.cpp
+  CvDllGameSpeedInfo.cpp
+  CvDllHandicapInfo.cpp
+  CvDllImprovementInfo.cpp
+  CvDllInterfaceModeInfo.cpp
+  CvDllLeaderheadInfo.cpp
+  CvDllMap.cpp
+  CvDllMinorCivInfo.cpp
+  CvDllMissionData.cpp
+  CvDllMissionInfo.cpp
+  CvDllNetInitInfo.cpp
+  CvDllNetLoadGameInfo.cpp
+  CvDllNetMessageHandler.cpp
+  CvDllNetworkSyncronization.cpp
+  CvDllPathFinderUpdate.cpp
+  CvDllPlayer.cpp
+  CvDllPlayerColorInfo.cpp
+  CvDllPlayerOptionInfo.cpp
+  CvDllPlot.cpp
+  CvDllPolicyInfo.cpp
+  CvDllPreGame.cpp
+  CvDllPromotionInfo.cpp
+  CvDllRandom.cpp
+  CvDllResourceInfo.cpp
+  CvDllScriptSystemUtility.cpp
+  CvDllTeam.cpp
+  CvDllTechInfo.cpp
+  CvDllTerrainInfo.cpp
+  CvDllUnit.cpp
+  CvDllUnitCombatClassInfo.cpp
+  CvDllUnitInfo.cpp
+  CvDllVictoryInfo.cpp
+  CvDllWorldBuilderMapLoader.cpp
+  CvDllWorldInfo.cpp
+  CvLuaArea.cpp
+  CvLuaArgsHandle.cpp
+  CvLuaCity.cpp
+  CvLuaDeal.cpp
+  CvLuaEnums.cpp
+  CvLuaFractal.cpp
+  CvLuaGame.cpp
+  CvLuaGameInfo.cpp
+  CvLuaLeague.cpp
+  CvLuaMap.cpp
+  CvLuaPlayer.cpp
+  CvLuaPlot.cpp
+  CvLuaSupport.cpp
+  CvLuaTeam.cpp
+  CvLuaTeamTech.cpp
+  CvLuaUnit.cpp
+  Microsoft (R) Windows (R) Resource Compiler Version 6.1.6723.1
+  
+  Copyright (C) Microsoft Corporation.  All rights reserved.
+  
+  
+C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\Microsoft.CppBuild.targets(990,5): warning MSB8012: TargetPath(E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildOutput\VS2010_ModWin32\CvGameCoreDLL_Expansion2Win32Mod.dll) does not match the Linker's OutputFile property value (E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\CvGameCore_Expansion2.dll). This may cause your project to build incorrectly. To correct this, please make sure that $(OutDir), $(TargetName) and $(TargetExt) property values match the value specified in %(Link.OutputFile).
+C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\Microsoft.CppBuild.targets(992,5): warning MSB8012: TargetName(CvGameCoreDLL_Expansion2Win32Mod) does not match the Linker's OutputFile property value (CvGameCore_Expansion2). This may cause your project to build incorrectly. To correct this, please make sure that $(OutDir), $(TargetName) and $(TargetExt) property values match the value specified in %(Link.OutputFile).
+  Microsoft (R) Incremental Linker Version 9.00.30729.01
+  Copyright (C) Microsoft Corporation.  All rights reserved.
+  
+  "/OUT:E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildOutput\VS2010_ModWin32\CvGameCore_Expansion2.dll" /INCREMENTAL:NO "/LIBPATH:E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\CvWorldBuilderMap\lib\\" "/LIBPATH:E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\CvGameCoreDLLUtil\lib\\" "/LIBPATH:E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\CvLocalization\lib\\" "/LIBPATH:E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\CvGameDatabase\lib\\" "/LIBPATH:E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\FirePlace\lib\\" "/LIBPATH:E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\ThirdPartyLibs\Lua51\lib\\" CvWorldBuilderMapWin32.lib CvGameCoreDLLUtilWin32.lib CvLocalizationWin32.lib CvGameDatabaseWin32.lib FireWorksWin32.lib FLuaWin32.lib lua51_Win32.lib winmm.lib kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib "/DEF:E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\CvGameCoreDLL_Expansion2\CvGameCoreDLL.def" /MANIFEST "/ManifestFile:E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvGameCoreDLL_Expansion2Win32Mod.dll.intermediate.manifest" "/MANIFESTUAC:level='asInvoker' uiAccess='false'" /DEBUG "/PDB:E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildOutput\VS2010_ModWin32\CvGameCoreDLL_Expansion2Win32Mod.pdb" /SUBSYSTEM:WINDOWS /LARGEADDRESSAWARE /OPT:REF /OPT:ICF /TLBID:1 /DYNAMICBASE:NO "/IMPLIB:E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildOutput\VS2010_ModWin32\CvGameCoreDLL_Expansion2Win32Mod.lib" /MACHINE:X86 /DLL "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvGameCoreDLL.res" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CustomMods.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvAchievementInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvCityManager.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvEventLog.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvGreatPersonInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvPlotInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvQuestInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvTargeting.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\_precompile.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvAchievementUnlocker.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvAdvisorCounsel.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvAdvisorRecommender.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvAIOperation.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvArea.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvArmyAI.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvAStar.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvBarbarians.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvBeliefClasses.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvBuilderTaskingAI.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvBuildingClasses.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvBuildingProductionAI.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvCity.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvCityAI.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvCityCitizens.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvCityConnections.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvCitySpecializationAI.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvCityStrategyAI.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvCultureClasses.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDangerPlots.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDatabaseUtility.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDealAI.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDealClasses.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDiplomacyAI.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDiplomacyRequests.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvEconomicAI.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvEmphasisClasses.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvEspionageClasses.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvFlavorManager.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvFractal.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvGame.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvGameCoreDLL.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvGameCoreEnumSerialization.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvGameCoreUtils.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvGameQueries.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvGameTextMgr.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvGlobals.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvGoodyHuts.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvGrandStrategyAI.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvHomelandAI.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvImprovementClasses.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvInfos.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvInfosSerializationHelper.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvInternalGameCoreUtils.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvMap.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvMapGenerator.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvMilitaryAI.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvMinorCivAI.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvNotificationClasses.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvNotifications.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvPlayer.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvPlayerAI.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvPlayerManager.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvPlot.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvPlotManager.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvPolicyAI.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvPolicyClasses.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvPopupInfoSerialization.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvPopupReturn.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvPreGame.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvProcessProductionAI.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvProjectClasses.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvProjectProductionAI.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvPromotionClasses.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvRandom.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvReligionClasses.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvReplayInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvReplayMessage.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvSiteEvaluationClasses.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvStartPositioner.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\cvStopWatch.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvStructs.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvTacticalAI.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvTacticalAnalysisMap.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvTeam.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvTechAI.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvTechClasses.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvTradeClasses.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvTraitClasses.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvTreasury.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvTypes.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvUnit.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvUnitClasses.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvUnitCombat.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvUnitCycler.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvUnitMission.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvUnitMovement.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvUnitProductionAI.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvVotingClasses.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvWonderProductionAI.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvWorldBuilderMapLoader.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllBuildInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllBuildingInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllCity.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllCivilizationInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllColorInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllCombatInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllContext.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllDatabaseUtility.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllDeal.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllDealAI.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllDiplomacyAI.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllDlcPackageInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllEraInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllFeatureInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllGame.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllGameAsynch.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllGameDeals.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllGameOptionInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllGameSpeedInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllHandicapInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllImprovementInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllInterfaceModeInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllLeaderheadInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllMap.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllMinorCivInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllMissionData.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllMissionInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllNetInitInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllNetLoadGameInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllNetMessageHandler.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllNetworkSyncronization.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllPathFinderUpdate.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllPlayer.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllPlayerColorInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllPlayerOptionInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllPlot.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllPolicyInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllPreGame.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllPromotionInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllRandom.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllResourceInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllScriptSystemUtility.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllTeam.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllTechInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllTerrainInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllUnit.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllUnitCombatClassInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllUnitInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllVictoryInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllWorldBuilderMapLoader.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvDllWorldInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvLuaArea.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvLuaArgsHandle.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvLuaCity.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvLuaDeal.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvLuaEnums.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvLuaFractal.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvLuaGame.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvLuaGameInfo.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvLuaLeague.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvLuaMap.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvLuaPlayer.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvLuaPlot.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvLuaSupport.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvLuaTeam.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvLuaTeamTech.obj" 
+  "E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildTemp\VS2010_CvGameCoreDLL_Expansion2ModWin32\CvLuaUnit.obj" /LTCG 
+     Creating library E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildOutput\VS2010_ModWin32\CvGameCoreDLL_Expansion2Win32Mod.lib and object E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildOutput\VS2010_ModWin32\CvGameCoreDLL_Expansion2Win32Mod.exp
+  Generating code
+  Finished generating code
+CvWorldBuilderMapWin32.lib(CvWorldBuilderMapPCH.obj) : warning LNK4099: PDB 'vc90.pdb' was not found with 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\CvWorldBuilderMap\lib\\CvWorldBuilderMapWin32.lib' or at 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\vc90.pdb'; linking object as if no debug info
+FireWorksWin32.lib(FStlContainerSerialization.obj) : warning LNK4099: PDB 'cvgamecorefireworksfinal releasewin32.pdb' was not found with 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\FirePlace\lib\\FireWorksWin32.lib' or at 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\cvgamecorefireworksfinal releasewin32.pdb'; linking object as if no debug info
+FireWorksWin32.lib(FCrc32.obj) : warning LNK4099: PDB 'cvgamecorefireworksfinal releasewin32.pdb' was not found with 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\FirePlace\lib\\FireWorksWin32.lib' or at 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\cvgamecorefireworksfinal releasewin32.pdb'; linking object as if no debug info
+FireWorksWin32.lib(FMemHooks.obj) : warning LNK4099: PDB 'cvgamecorefireworksfinal releasewin32.pdb' was not found with 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\FirePlace\lib\\FireWorksWin32.lib' or at 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\cvgamecorefireworksfinal releasewin32.pdb'; linking object as if no debug info
+CvWorldBuilderMapWin32.lib(CvWorldBuilderMapModData.obj) : warning LNK4099: PDB 'vc90.pdb' was not found with 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\CvWorldBuilderMap\lib\\CvWorldBuilderMapWin32.lib' or at 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\vc90.pdb'; linking object as if no debug info
+FireWorksWin32.lib(FAutoVariableBase.obj) : warning LNK4099: PDB 'cvgamecorefireworksfinal releasewin32.pdb' was not found with 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\FirePlace\lib\\FireWorksWin32.lib' or at 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\cvgamecorefireworksfinal releasewin32.pdb'; linking object as if no debug info
+FireWorksWin32.lib(FDialogTemplate.obj) : warning LNK4099: PDB 'cvgamecorefireworksfinal releasewin32.pdb' was not found with 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\FirePlace\lib\\FireWorksWin32.lib' or at 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\cvgamecorefireworksfinal releasewin32.pdb'; linking object as if no debug info
+FireWorksWin32.lib(StdAfx.obj) : warning LNK4099: PDB 'cvgamecorefireworksfinal releasewin32.pdb' was not found with 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\FirePlace\lib\\FireWorksWin32.lib' or at 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\cvgamecorefireworksfinal releasewin32.pdb'; linking object as if no debug info
+FireWorksWin32.lib(FIFile.obj) : warning LNK4099: PDB 'cvgamecorefireworksfinal releasewin32.pdb' was not found with 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\FirePlace\lib\\FireWorksWin32.lib' or at 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\cvgamecorefireworksfinal releasewin32.pdb'; linking object as if no debug info
+CvWorldBuilderMapWin32.lib(CvWorldBuilderMapTypeDesc.obj) : warning LNK4099: PDB 'vc90.pdb' was not found with 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\CvWorldBuilderMap\lib\\CvWorldBuilderMapWin32.lib' or at 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\vc90.pdb'; linking object as if no debug info
+FireWorksWin32.lib(FTimer.obj) : warning LNK4099: PDB 'cvgamecorefireworksfinal releasewin32.pdb' was not found with 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\FirePlace\lib\\FireWorksWin32.lib' or at 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\cvgamecorefireworksfinal releasewin32.pdb'; linking object as if no debug info
+FireWorksWin32.lib(FDataStream.obj) : warning LNK4099: PDB 'cvgamecorefireworksfinal releasewin32.pdb' was not found with 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\FirePlace\lib\\FireWorksWin32.lib' or at 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\cvgamecorefireworksfinal releasewin32.pdb'; linking object as if no debug info
+CvWorldBuilderMapWin32.lib(CvWorldBuilderMap.obj) : warning LNK4099: PDB 'vc90.pdb' was not found with 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\CvWorldBuilderMap\lib\\CvWorldBuilderMapWin32.lib' or at 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\vc90.pdb'; linking object as if no debug info
+FireWorksWin32.lib(FAutoArchive.obj) : warning LNK4099: PDB 'cvgamecorefireworksfinal releasewin32.pdb' was not found with 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\FirePlace\lib\\FireWorksWin32.lib' or at 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\cvgamecorefireworksfinal releasewin32.pdb'; linking object as if no debug info
+FireWorksWin32.lib(FError.obj) : warning LNK4099: PDB 'cvgamecorefireworksfinal releasewin32.pdb' was not found with 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\FirePlace\lib\\FireWorksWin32.lib' or at 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\cvgamecorefireworksfinal releasewin32.pdb'; linking object as if no debug info
+FireWorksWin32.lib(FCriticalSection.obj) : warning LNK4099: PDB 'cvgamecorefireworksfinal releasewin32.pdb' was not found with 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\FirePlace\lib\\FireWorksWin32.lib' or at 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\cvgamecorefireworksfinal releasewin32.pdb'; linking object as if no debug info
+FireWorksWin32.lib(FTempHeap.obj) : warning LNK4099: PDB 'cvgamecorefireworksfinal releasewin32.pdb' was not found with 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\FirePlace\lib\\FireWorksWin32.lib' or at 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\cvgamecorefireworksfinal releasewin32.pdb'; linking object as if no debug info
+CvWorldBuilderMapWin32.lib(CvWorldBuilderMapTypeGroup.obj) : warning LNK4099: PDB 'vc90.pdb' was not found with 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\CvWorldBuilderMap\lib\\CvWorldBuilderMapWin32.lib' or at 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\vc90.pdb'; linking object as if no debug info
+FireWorksWin32.lib(FString.obj) : warning LNK4099: PDB 'cvgamecorefireworksfinal releasewin32.pdb' was not found with 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\FirePlace\lib\\FireWorksWin32.lib' or at 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\cvgamecorefireworksfinal releasewin32.pdb'; linking object as if no debug info
+FireWorksWin32.lib(FILogFile.obj) : warning LNK4099: PDB 'cvgamecorefireworksfinal releasewin32.pdb' was not found with 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\FirePlace\lib\\FireWorksWin32.lib' or at 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\cvgamecorefireworksfinal releasewin32.pdb'; linking object as if no debug info
+FireWorksWin32.lib(FMemoryStream.obj) : warning LNK4099: PDB 'cvgamecorefireworksfinal releasewin32.pdb' was not found with 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\FirePlace\lib\\FireWorksWin32.lib' or at 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\cvgamecorefireworksfinal releasewin32.pdb'; linking object as if no debug info
+FireWorksWin32.lib(FEndian.obj) : warning LNK4099: PDB 'cvgamecorefireworksfinal releasewin32.pdb' was not found with 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\FirePlace\lib\\FireWorksWin32.lib' or at 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\cvgamecorefireworksfinal releasewin32.pdb'; linking object as if no debug info
+FireWorksWin32.lib(FDebugHelper.obj) : warning LNK4099: PDB 'cvgamecorefireworksfinal releasewin32.pdb' was not found with 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\FirePlace\lib\\FireWorksWin32.lib' or at 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\cvgamecorefireworksfinal releasewin32.pdb'; linking object as if no debug info
+CvGameCoreDLLUtilWin32.lib(CvEnumSerialization.obj) : warning LNK4099: PDB 'vc90.pdb' was not found with 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\CvGameCoreDLLUtil\lib\\CvGameCoreDLLUtilWin32.lib' or at 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\vc90.pdb'; linking object as if no debug info
+CvGameCoreDLLUtilWin32.lib(CvStringUtils.obj) : warning LNK4099: PDB 'vc90.pdb' was not found with 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\CvGameCoreDLLUtil\lib\\CvGameCoreDLLUtilWin32.lib' or at 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\vc90.pdb'; linking object as if no debug info
+FLuaWin32.lib(FLuaCommon.obj) : warning LNK4099: PDB 'vc90.pdb' was not found with 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\FirePlace\lib\\FLuaWin32.lib' or at 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\vc90.pdb'; linking object as if no debug info
+FLuaWin32.lib(FLuaTypes.obj) : warning LNK4099: PDB 'vc90.pdb' was not found with 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\FirePlace\lib\\FLuaWin32.lib' or at 'E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\BuildOutput\VS2010_ModWin32\vc90.pdb'; linking object as if no debug info
+  CvGameCoreDLL_Expansion2.vs2010.vcxproj -> E:\Software\SUPERPOWERS\_DLLSOURCE\DLL-VMC-PNM_DLL_v.92\\BuildOutput\VS2010_ModWin32\CvGameCoreDLL_Expansion2Win32Mod.dll
