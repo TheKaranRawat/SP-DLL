@@ -3945,7 +3945,9 @@ CvUnitCombat::ATTACK_RESULT CvUnitCombat::AttackNuclear(CvUnit& kAttacker, int i
 	if(NULL == pPlot)
 		return eResult;
 
-	bool bDoImmediate = CvPreGame::quickCombat();
+	// bool bDoImmediate = CvPreGame::quickCombat();
+	//  Nukes always play their animation, regardless of the Quick Combat option
+	bool bDoImmediate = false;
 	CvCombatInfo kCombatInfo;
 	CvUnitCombat::GenerateNuclearCombatInfo(kAttacker, *pPlot, &kCombatInfo);
 	CvAssertMsg(!kAttacker.isDelayedDeath(), "Trying to battle and the attacker is already dead!");

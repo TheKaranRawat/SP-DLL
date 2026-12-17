@@ -4997,7 +4997,18 @@ bool CvUnit::canDisembark(const CvPlot* pPlot) const
 
 //	--------------------------------------------------------------------------------
 bool CvUnit::canEmbarkOnto(const CvPlot& originPlot, const CvPlot& targetPlot, bool bOverrideEmbarkedCheck /* = false */, bool bIsDestination /* = false */) const
-{
+{	
+
+	// Block land units embarking from territory owned by a team they are at war with
+	if (getDomainType() == DOMAIN_LAND && !originPlot.isWater() && targetPlot.isWater())
+	{
+		const TeamTypes eOwnerTeam = originPlot.getTeam();
+		if (eOwnerTeam != NO_TEAM && GET_TEAM(getTeam()).isAtWar(eOwnerTeam))
+		{
+			return false;
+		}
+	}
+
 	VALIDATE_OBJECT
 	if(isEmbarked() && !bOverrideEmbarkedCheck)
 	{
